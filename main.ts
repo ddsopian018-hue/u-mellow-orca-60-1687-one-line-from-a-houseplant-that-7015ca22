@@ -1,8 +1,9 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+/* At Peace With How This Ends — the 47th reminder */
 const line =
-  "You moved me to the bathroom for the humidity in March and forgot I was in there, so I've stopped making new leaves for the shampoo bottles.";
+  "Your plant app sent its 47th 'water me' reminder on Tuesday; I've read every one over your shoulder, and I'm at peace with how this ends.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
